@@ -90,8 +90,10 @@ scores 980122 with it).
 ## Files for parent bundle + submit
 
 - Repo: https://github.com/sixthin016/news-image-20261127-v27
-- Commit: `78a5110d9ea205092bc9af3ca082b109a1464bf4` (verified on
-  GitHub: origin HEAD matches; all 8 top-level entries present)
+- Commit to submit: `2b52d0c8931143a9b40ac02092d520ea7a1181ef`
+  (build commit `78a5110d9ea205092bc9af3ca082b109a1464bf4` + this
+  report update; entry.png / main.py identical in both; origin
+  HEAD verified to match)
 - Local folder: `~/workspace/makefun/news-image-20261127-v27/`
   (`assets/entry.png`, `tools/generate.py`, `main.py`, `README.md`,
   `NOTES.md`, `DISSECTION-v2.7.md`, `V27-REPORT.md`, `LICENSE`)
